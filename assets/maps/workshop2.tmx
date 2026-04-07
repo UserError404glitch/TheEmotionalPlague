@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.1" orientation="orthogonal" renderorder="right-down" width="40" height="100" tilewidth="16" tileheight="16" infinite="0" nextlayerid="2" nextobjectid="15">
+ <objectgroup id="3" name="Ground">
+  <object id="1" x="0" y="0" width="16" height="1600"/>
+  <object id="2" x="624" y="0" width="16" height="1600"/>
+  <object id="3" x="0" y="1568" width="640" height="32"/>
+  <object id="4" x="95" y="1440" width="65" height="16"/>
+  <object id="5" x="304" y="1251.33" width="64" height="16"/>
+  <object id="6" x="450" y="1200" width="64" height="16"/>
+  <object id="7" x="200" y="1050" width="128" height="16"/>
+  <object id="8" x="50" y="900" width="64" height="16"/>
+  <object id="9" x="300" y="750" width="32" height="150"/>
+  <object id="10" x="450" y="650" width="64" height="16"/>
+  <object id="11" x="200" y="500" width="64" height="16"/>
+  <object id="12" x="400" y="350" width="64" height="16"/>
+  <object id="13" x="150" y="200" width="64" height="16"/>
+  <object id="14" x="0" y="0" width="640" height="16"/>
+  <object id="15" x="300" y="100" width="340" height="16"/>
+  <object id="6" x="207.682" y="1504.18" width="64.1364" height="16"/>
+  <object id="8" x="208.212" y="1376.21" width="63.6364" height="15.5455"/>
+  <object id="10" x="112.091" y="1311.42" width="47.7273" height="15.5455"/>
+  <object id="11" x="415.376" y="1439.58" width="64.6866" height="15.9229"/>
+  <object id="12" x="544.601" y="1503.96" width="63.8272" height="15.9229"/>
+  <object id="13" x="544.801" y="1374.6" width="63.3296" height="15.4706"/>
+  <object id="14" x="432.381" y="1312.62" width="47.4972" height="15.4706"/>
+ </objectgroup>
+ <objectgroup id="4" name="Hazards">
+  <object id="16" x="200" y="1584" width="200" height="16"/>
+ </objectgroup>
+ <objectgroup id="1" name="Goal">
+  <object id="3" x="571" y="67.5" width="32" height="32"/>
+  <object id="7" x="591.121" y="1540.68" width="26.8892" height="23.1648"/>
+ </objectgroup>
+</map>

@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.1" orientation="orthogonal" renderorder="right-down" width="50" height="70" tilewidth="16" tileheight="16" infinite="0" nextlayerid="10" nextobjectid="232">
+ <tileset firstgid="1" name="Dungeon Tile Set" tilewidth="16" tileheight="16" tilecount="270" columns="15">
+  <image source="tilesets/Dungeon Tile Set.png" width="240" height="288"/>
+  <tile id="211">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0.5" y="8" width="15.25" height="7.75"/>
+   </objectgroup>
+  </tile>
+  <tile id="212">
+   <objectgroup>
+    <object id="1" x="0.5" y="8" width="15.25" height="7.75"/>
+   </objectgroup>
+  </tile>
+  <tile id="213">
+   <objectgroup>
+    <object id="1" x="0.5" y="8" width="15.25" height="7.75"/>
+   </objectgroup>
+  </tile>
+  <tile id="214">
+   <objectgroup>
+    <object id="1" x="0.5" y="8" width="15.25" height="7.75"/>
+   </objectgroup>
+  </tile>
+  <tile id="215">
+   <objectgroup>
+    <object id="1" x="0.5" y="8" width="15.25" height="7.75"/>
+   </objectgroup>
+  </tile>
+  <tile id="216">
+   <objectgroup>
+    <object id="1" x="0.5" y="8" width="15.25" height="7.75"/>
+   </objectgroup>
+  </tile>
+ </tileset>
+ <layer id="4" name="Bckground" width="50" height="70" opacity="0.97">
+  <data encoding="base64" compression="zlib">
+   eJzt1DEVgDAQRMFooAQFoIAoABPxb4N7GKBIcyFTTLvvV9tKKQ0AAAAAAAAAgNcatgQdvfZwJOhgLkuCBv7PTwMAwHzOUAfY/HKFe4BN6PUAanX0rg==
+  </data>
+ </layer>
+ <layer id="6" name="Bg_deco" width="50" height="70" opacity="0.5">
+  <data encoding="base64" compression="zlib">
+   eJzt2ksOgCAMBUAP4v3P6dqYED8UoZ05gKGP8lZuG5nsfx9goC+z9sqpUt6M83SvZtrDmc4CrKHVG3c7Jap7dFoO7pEM7DHU490DM6rQTRVmBPLTZVcyiSXfObmXM3nAf7w/eorcJ7tKRva6TT61fL3vFf5N2jt/r5KMud2Z6c3cGbMCYh1OygPV
+  </data>
+ </layer>
+ <layer id="5" name="Decorations" width="50" height="70">
+  <data encoding="base64" compression="zlib">
+   eJzt2k0KgzAQhuE5g4vue/8DaBXBldTiFdQepSMqlJCFos1f3we+hWjMZCExGhGkYNCMmknz9lsKAABWzFUAQpCtid19Tey2cXSal+daAAAAAABhuYk0vmu4wjyOVMYSAvM780NTaqoL7gkAgA3/NgHErpblnTd2ve8C8Ff2rDNr4zg/2Ie5np3bF1/nXe2zMp+twnrVfu3J9sAvpDAPAi49ZdnL5Wo/19Yfe8fS9AFy9ing
+  </data>
+ </layer>
+ <layer id="7" name="Object_deco" width="50" height="70" opacity="0.5">
+  <data encoding="base64" compression="zlib">
+   eJzt2u0NgyAQgOEby7qA3a8TmHSDDtBJ+jFKadJfTVAOEY/jfZL7Y0DhwAs1FQFQw5jYZghxSrzHf9tLxrjWnpFrCnEu0HaOXB+l3Fi17r9INUt8HjnPBnKwd+KOqiVrLI2L/ZPP0jquaWmsWkvnK42lHNXIn+Z8VVNKjdCen4DWeK6hANKUOm8czdp5o5f62ss8rfGcd2oSvvgN1pfYenurdd7mA9YU6BXvPlrDnsVerO2tQXx8U5iEbwoo7xHiGeIV4q3oZ+09b9leuWSNyuohn6lz3JKL64a+ltwy+3naRx7Xkv+AQesD868epA==
+  </data>
+ </layer>
+ <layer id="2" name="Ground Layer" width="50" height="70">
+  <data encoding="base64" compression="zlib">
+   eJztmktOQyEUhv8tqKnjv0bHanQB3aG6hLuK+oiJI0duwcdShAGRkvLmcqHyJWcGp/0K4VxO7xrA+kDiVsRVp3GjeZyJ+Bbxgz+eRDyLeEE5fDlfE+YTux4t8JEwh2jPIwVieLQEMa/Hg4g7EUcijmeMXA/1PWXcO8adAm/62Vg6cj1ikC5z1Y+aHjqqRmxFPFrG+OqMnPcp4gthHvre8e2fUFSNeC+QS0KM86oliF2PknunJsRhrkevEOHnVct7jfg/62HDrCu2NVPjSjxHzeERS4nnKNvvRfTlYYMYHrEMj/0e+jlD1PNYAZvcu5QNop6HJNfFBlHXQ5LjYoOo7yFJdWmhfphIl9h7uA1iOQ+Jfjffdx/Xe71bRx5iWQ8feq/XdZcn2vZwsVT9mBNieLQEseuRcrc58XxGbK/als813/Qo/bygk5vP1euu6RHapxbjNrE5Snnk9u9svWobZk0k6q1HScyaSPTpYUIMD5tHyf6jr2+lINpej9D8RB8ek2ccUc+j1H/PS3uk5m5tXw2P/+ExHYDH1LmHefb16mEyPIZHSkyRHpeIf/fpOtAjJbfK7+tBmB69QgyPliD69lD1kOjbQ0EMj5YgynuEvJ8Twwr+uy5R3iO2zruQDufw13uiXY9QB9PjAmX6GXr+nDyhDuvIsT3ELz8044g=
+  </data>
+ </layer>
+ <layer id="8" name="Hazard_deco" width="50" height="70">
+  <data encoding="base64" compression="zlib">
+   eJztml1OwzAMgHsUHrgO45UHQEgIeIC9DZ57lB2lp9guse0MOBKVoipx7NR2Q+dPita1ruPM+bOXrlsnX4znU1nsWUouJ4PpvQaelzZgBo9LG+CgnLpuv7QNEpyV2nEXXW8Sz1P3MDD5MM4vyv74hvKhWYEx3DWmdH+N89V/Xj8cRwMf586aOEA5RmUkvgcyvb1lPDaZ65xM4B7R5+OcB8QDN4rqzTgrt4Pbr2Bf34NN/Yk5Bi+N+QPa8PL3uV/WkjyU8QG/6wBtGMAfQ209IY56q32ZSW3/obIT1pcbHxb9R8sncb+S6D8UpP3SAqV8LhbHr3E9dxwH51hRauKdaRw1V0dMal9CySlj8U2JqS5KvpoSgzmOBPF67vkrRwrfJzojh0SRwGK+4q7X1Hd9fPCwzItq9ivtvKgVreVFHV2k5qtrOu/0amBHYM58pXne6Z0gY70Ohnwu1S8U+ynkztdOv2+J+j4zOkrncqn6nXbw+Lwt1rhv935lT+68kDSa+eNUnvpWsT5JwtqO/U/9JFAH5mOJ/0p+oDwUZHLtmJPX4L6D6SnZPyLhj5b4BcaedkI=
+  </data>
+ </layer>
+ <objectgroup id="3" name="Ground" visible="0">
+  <object id="156" x="-0.666667" y="1088.67" width="802.667" height="31.8333"/>
+  <object id="157" x="304" y="1039.33" width="48" height="81.5"/>
+  <object id="159" x="639.5" y="1040" width="129" height="17.5"/>
+  <object id="161" x="736" y="975.818" width="47.8182" height="15.0909"/>
+  <object id="162" x="399" y="735.5" width="241" height="192.5"/>
+  <object id="163" x="640" y="736" width="48" height="16"/>
+  <object id="164" x="640" y="912" width="48" height="16"/>
+  <object id="165" x="704" y="832" width="64" height="16"/>
+  <object id="166" x="608" y="688" width="32" height="48"/>
+  <object id="167" x="656" y="576" width="112" height="48"/>
+  <object id="168" x="400" y="576" width="176" height="48"/>
+  <object id="170" x="315.125" y="687.875" width="25.875" height="10.125"/>
+  <object id="171" x="255.875" y="624" width="37.5" height="10.375"/>
+  <object id="172" x="32" y="576" width="224" height="336"/>
+  <object id="173" x="400" y="304" width="272" height="176"/>
+  <object id="174" x="730.909" y="512.364" width="38.5455" height="9.45455"/>
+  <object id="175" x="671.091" y="446.909" width="38.3636" height="10.9091"/>
+  <object id="176" x="730.727" y="384" width="37.8182" height="9.81818"/>
+  <object id="177" x="672.333" y="320" width="38.3636" height="10.1818"/>
+  <object id="178" x="384" y="112" width="384" height="48"/>
+  <object id="179" x="362.375" y="111.625" width="23.375" height="9.75"/>
+  <object id="180" x="233.667" y="127.333" width="42.6667" height="11.3333"/>
+  <object id="182" x="122.333" y="176.667" width="57.3333" height="10"/>
+  <object id="183" x="32" y="224" width="36.6667" height="9.66667"/>
+  <object id="184" x="123" y="272.667" width="26.6667" height="10.3333"/>
+  <object id="185" x="218.333" y="303.667" width="74.6667" height="11.3333"/>
+  <object id="187" x="0" y="0" width="32" height="1136"/>
+  <object id="188" x="768" y="0" width="32" height="1120"/>
+  <object id="189" x="0" y="0" width="832" height="32"/>
+  <object id="190" x="1578" y="200"/>
+  <object id="194" x="640" y="896" width="16" height="16"/>
+  <object id="195" x="752" y="800" width="16" height="16"/>
+  <object id="196" x="736" y="816" width="16" height="16"/>
+  <object id="197" x="752" y="816" width="16" height="16"/>
+  <object id="198" x="640" y="720" width="16"/>
+  <object id="199" x="640" y="720" width="16" height="16"/>
+  <object id="200" x="32" y="912" width="224" height="16"/>
+  <object id="202" x="640" y="1040">
+   <polygon points="0,0 -48,48 0,48 0,0"/>
+  </object>
+  <object id="225" x="378.625" y="575.625" width="21.25" height="10.25"/>
+  <object id="226" x="378.333" y="304" width="21.6667" height="9.66667"/>
+  <object id="228" x="512" y="256" width="32" height="48"/>
+ </objectgroup>
+ <objectgroup id="4" name="Hazards" visible="0">
+  <object id="206" x="543.5" y="294.75" width="61.75" height="8.75"/>
+  <object id="207" x="450" y="295.25" width="58" height="7.75"/>
+  <object id="208" x="33.0909" y="566.545" width="221.273" height="8.36364"/>
+  <object id="210" x="159.333" y="366.333" width="49" height="51">
+   <ellipse/>
+  </object>
+  <object id="211" x="64.3333" y="414.667" width="47.3333" height="47.6667">
+   <ellipse/>
+  </object>
+  <object id="212" x="386.75" y="339" width="4" height="40.25"/>
+  <object id="213" x="39.6667" y="101" width="3.66667" height="43.3333"/>
+  <object id="214" x="262.182" y="854.909" width="5.09091" height="38.5455"/>
+  <object id="215" x="386.727" y="770.909" width="5.45455" height="40"/>
+  <object id="216" x="705.273" y="1031.64" width="61.0909" height="7.09091"/>
+  <object id="217" x="351.818" y="1079.09" width="79.8182" height="7.81818"/>
+  <object id="219" x="239.455" y="1079.64" width="62.3636" height="8"/>
+  <object id="221" x="448.727" y="568.182" width="79.6364" height="7.27273"/>
+  <object id="222" x="721.091" y="568.182" width="45.6364" height="6.54545" opacity="0"/>
+  <object id="229" x="465.333" y="725.333" width="78.3333" height="9.66667"/>
+ </objectgroup>
+ <objectgroup id="1" name="Goal">
+  <object id="223" x="705.5" y="72.25" width="12.25" height="4.25" opacity="0"/>
+  <object id="230" x="54" y="1052.33" width="11" height="11.6667"/>
+ </objectgroup>
+ <objectgroup id="9" name="Spawns">
+  <object id="231" name="PlayerSpawn" x="101.955" y="1007.77" width="21.4545" height="19.6364"/>
+ </objectgroup>
+</map>

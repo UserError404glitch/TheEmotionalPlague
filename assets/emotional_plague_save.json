@@ -1,0 +1,6 @@
+{
+currentMapIndex: 4
+canWallClimb: true
+canDash: true
+canDoubleJump: true
+}

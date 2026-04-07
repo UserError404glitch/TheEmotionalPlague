@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.1" orientation="orthogonal" renderorder="right-down" width="50" height="70" tilewidth="16" tileheight="16" infinite="0" nextlayerid="6" nextobjectid="143">
+ <tileset firstgid="1" name="tileset" tilewidth="16" tileheight="16" tilecount="15" columns="5">
+  <image source="tilesets/tileset.png" width="80" height="48"/>
+ </tileset>
+ <tileset firstgid="16" name="vegetation" tilewidth="16" tileheight="16" tilecount="32" columns="8">
+  <image source="tilesets/vegetation.png" width="128" height="64"/>
+  <tile id="0"/>
+  <tile id="1"/>
+  <tile id="2"/>
+  <tile id="3"/>
+  <tile id="4"/>
+  <tile id="5"/>
+  <tile id="6"/>
+  <tile id="7"/>
+  <tile id="8"/>
+  <tile id="9"/>
+  <tile id="10"/>
+  <tile id="11"/>
+  <tile id="12"/>
+  <tile id="13"/>
+  <tile id="14"/>
+  <tile id="15"/>
+  <tile id="16"/>
+  <tile id="17"/>
+  <tile id="18"/>
+  <tile id="19"/>
+  <tile id="29"/>
+  <tile id="28"/>
+  <tile id="22"/>
+  <tile id="23"/>
+  <tile id="24"/>
+  <tile id="25"/>
+  <tile id="26"/>
+  <tile id="27"/>
+  <tile id="21"/>
+  <tile id="20"/>
+  <tile id="30"/>
+  <tile id="31"/>
+ </tileset>
+ <tileset firstgid="48" name="Dungeon Tile Set" tilewidth="16" tileheight="16" tilecount="270" columns="15">
+  <image source="tilesets/Dungeon Tile Set.png" width="240" height="288"/>
+  <tile id="0"/>
+  <tile id="1"/>
+  <tile id="2"/>
+  <tile id="3"/>
+  <tile id="4"/>
+  <tile id="5"/>
+  <tile id="6"/>
+  <tile id="7"/>
+  <tile id="8"/>
+  <tile id="9"/>
+  <tile id="10"/>
+  <tile id="11"/>
+  <tile id="12"/>
+  <tile id="13"/>
+  <tile id="14"/>
+  <tile id="15"/>
+  <tile id="16"/>
+  <tile id="17"/>
+  <tile id="18"/>
+  <tile id="19"/>
+  <tile id="20"/>
+  <tile id="21"/>
+  <tile id="22"/>
+  <tile id="23"/>
+  <tile id="24"/>
+  <tile id="25"/>
+  <tile id="26"/>
+  <tile id="27"/>
+  <tile id="28"/>
+  <tile id="29"/>
+  <tile id="30"/>
+  <tile id="31"/>
+  <tile id="32"/>
+  <tile id="33"/>
+  <tile id="34"/>
+  <tile id="35"/>
+  <tile id="36"/>
+  <tile id="37"/>
+  <tile id="38"/>
+  <tile id="39"/>
+  <tile id="40"/>
+  <tile id="41"/>
+  <tile id="42"/>
+  <tile id="43"/>
+  <tile id="44"/>
+  <tile id="45"/>
+  <tile id="46"/>
+  <tile id="47"/>
+  <tile id="48"/>
+  <tile id="49"/>
+  <tile id="50"/>
+  <tile id="51"/>
+  <tile id="52"/>
+  <tile id="53"/>
+  <tile id="54"/>
+  <tile id="55"/>
+  <tile id="56"/>
+  <tile id="57"/>
+  <tile id="58"/>
+  <tile id="59"/>
+  <tile id="60"/>
+  <tile id="61"/>
+  <tile id="62"/>
+  <tile id="63"/>
+  <tile id="64"/>
+  <tile id="65"/>
+  <tile id="66"/>
+  <tile id="67"/>
+  <tile id="68"/>
+  <tile id="69"/>
+  <tile id="70"/>
+  <tile id="71"/>
+  <tile id="72"/>
+  <tile id="73"/>
+  <tile id="74"/>
+  <tile id="75"/>
+  <tile id="76"/>
+  <tile id="77"/>
+  <tile id="78"/>
+  <tile id="79"/>
+  <tile id="80"/>
+  <tile id="81"/>
+  <tile id="82"/>
+  <tile id="83"/>
+  <tile id="84"/>
+  <tile id="85"/>
+  <tile id="86"/>
+  <tile id="87"/>
+  <tile id="88"/>
+  <tile id="89"/>
+  <tile id="90"/>
+  <tile id="91"/>
+  <tile id="92"/>
+  <tile id="93"/>
+  <tile id="94"/>
+  <tile id="95"/>
+  <tile id="96"/>
+  <tile id="97"/>
+  <tile id="98"/>
+  <tile id="99"/>
+  <tile id="100"/>
+  <tile id="101"/>
+  <tile id="102"/>
+  <tile id="103"/>
+  <tile id="104"/>
+  <tile id="105"/>
+  <tile id="106"/>
+  <tile id="107"/>
+  <tile id="108"/>
+  <tile id="109"/>
+  <tile id="110"/>
+  <tile id="111"/>
+  <tile id="112"/>
+  <tile id="113"/>
+  <tile id="114"/>
+  <tile id="115"/>
+  <tile id="116"/>
+  <tile id="117"/>
+  <tile id="118"/>
+  <tile id="119"/>
+  <tile id="120"/>
+  <tile id="121"/>
+  <tile id="122"/>
+  <tile id="123"/>
+  <tile id="124"/>
+  <tile id="125"/>
+  <tile id="126"/>
+  <tile id="127"/>
+  <tile id="128"/>
+  <tile id="129"/>
+  <tile id="130"/>
+  <tile id="131"/>
+  <tile id="132"/>
+  <tile id="133"/>
+  <tile id="134"/>
+  <tile id="135"/>
+  <tile id="136"/>
+  <tile id="137"/>
+  <tile id="138"/>
+  <tile id="139"/>
+  <tile id="140"/>
+  <tile id="141"/>
+  <tile id="142"/>
+  <tile id="143"/>
+  <tile id="144"/>
+  <tile id="145"/>
+  <tile id="146"/>
+  <tile id="147"/>
+  <tile id="148"/>
+  <tile id="149"/>
+  <tile id="150"/>
+  <tile id="151"/>
+  <tile id="152"/>
+  <tile id="153"/>
+  <tile id="154"/>
+  <tile id="155"/>
+  <tile id="156"/>
+  <tile id="157"/>
+  <tile id="158"/>
+  <tile id="159"/>
+  <tile id="160"/>
+  <tile id="161"/>
+  <tile id="162"/>
+  <tile id="163"/>
+  <tile id="164"/>
+  <tile id="165"/>
+  <tile id="166"/>
+  <tile id="167"/>
+  <tile id="168"/>
+  <tile id="169"/>
+  <tile id="170"/>
+  <tile id="171"/>
+  <tile id="172"/>
+  <tile id="173"/>
+  <tile id="174"/>
+  <tile id="175"/>
+  <tile id="176"/>
+  <tile id="177"/>
+  <tile id="178"/>
+  <tile id="179"/>
+  <tile id="180"/>
+  <tile id="181"/>
+  <tile id="182"/>
+  <tile id="183"/>
+  <tile id="184"/>
+  <tile id="185"/>
+  <tile id="186"/>
+  <tile id="187"/>
+  <tile id="188"/>
+  <tile id="189"/>
+  <tile id="190"/>
+  <tile id="191"/>
+  <tile id="192"/>
+  <tile id="193"/>
+  <tile id="194"/>
+  <tile id="195"/>
+  <tile id="196"/>
+  <tile id="197"/>
+  <tile id="198"/>
+  <tile id="199"/>
+  <tile id="200"/>
+  <tile id="201"/>
+  <tile id="202"/>
+  <tile id="203"/>
+  <tile id="204"/>
+  <tile id="205"/>
+  <tile id="206"/>
+  <tile id="207"/>
+  <tile id="208"/>
+  <tile id="209"/>
+  <tile id="210"/>
+  <tile id="211"/>
+  <tile id="212"/>
+  <tile id="213"/>
+  <tile id="214"/>
+  <tile id="215"/>
+  <tile id="216"/>
+  <tile id="217"/>
+  <tile id="218"/>
+  <tile id="219"/>
+  <tile id="220"/>
+  <tile id="221"/>
+  <tile id="222"/>
+  <tile id="223"/>
+  <tile id="224"/>
+  <tile id="225"/>
+  <tile id="226"/>
+  <tile id="227"/>
+  <tile id="228"/>
+  <tile id="229"/>
+  <tile id="230"/>
+  <tile id="231"/>
+  <tile id="235"/>
+  <tile id="236"/>
+  <tile id="237"/>
+  <tile id="238"/>
+  <tile id="239"/>
+  <tile id="240"/>
+  <tile id="241"/>
+  <tile id="242"/>
+  <tile id="243"/>
+  <tile id="244"/>
+  <tile id="245"/>
+  <tile id="246"/>
+  <tile id="247"/>
+  <tile id="248"/>
+  <tile id="249"/>
+  <tile id="250"/>
+  <tile id="251"/>
+  <tile id="252"/>
+  <tile id="253"/>
+  <tile id="254"/>
+  <tile id="255"/>
+  <tile id="256"/>
+  <tile id="257"/>
+  <tile id="258"/>
+  <tile id="259"/>
+  <tile id="260"/>
+  <tile id="261"/>
+  <tile id="262"/>
+  <tile id="263"/>
+  <tile id="264"/>
+  <tile id="232"/>
+  <tile id="233"/>
+  <tile id="234"/>
+  <tile id="265"/>
+  <tile id="266"/>
+  <tile id="267"/>
+  <tile id="268"/>
+  <tile id="269"/>
+ </tileset>
+ <layer id="3" name="Background" width="50" height="70" tintcolor="#424273">
+  <data encoding="base64" compression="zlib">
+   eJztwzENAAAMBKFb37/hiugKCaumqqqqqqqqqqqqqqqqqs8HgiJ7DQ==
+  </data>
+ </layer>
+ <layer id="1" name="ground_deco" width="50" height="70">
+  <data encoding="base64" compression="zlib">
+   eJztWttuFDEMTbm1iwQtFFAvgLZvbOH/P4CfAt6IBUeyjJ3YE8/srJgjWeplxvFJHMd2ppQNc+P+rJSPVT6dxd67Yj+/q/Le+awG+f6bKm+DdjxW+79W+WbwuDbev3GOI5/1zNttlbug7puq77bKnaH3vqPnu3M8oDdvp4LevAGHZcwpD1W+VNmzv/2o8rPKL/Z/L55WeSbkeYahBl4o47XEa8tFlZ2Ql+IZrncUfBxyjdeGPDFs0UDr5uGB8T80dHGf8PLQxqE4SDHuVfnDxcODfOq8+HgQPjd0edeMj0M+Jv2G4iBiHHG57OgjaGvhXUvLRs8zksvovszm4YE2Xmt9PLB4RGNKJL60eEzlgr3U0x2R3lpm6NBgrcnGY+NBQmejJ9ZK0B7h52dEtPO4Z0NPxxQOwBXjE5HLv+9665adoQM2jAK1hGZPr1ajdyN1CwcfL1JX9TDVnlMZD6Ca4HCEcbNBeaXnrH1gskZQjO7FVa0us3Lgqb2WUXh48LjHY7mGOXsG5At743/eeoA/Dy4avD2DCLg/WHtgSoxHvrAEUBfibLXm3Bvj+Zyg3lwCNGfIa1o1OGDtZWk7l2zIHhHWAvu3VYOXYtf0PQFGejvcBmvuvLny1PwYyMjTWzaM9FdGeaCOHum5SV1Rv4/yaNUIc/tEhgD0s1XzeHsMa+EB0focnjWZoz8ywmOnzO3afSubx7HWROOhxb9IDD7Gmkge0R752ngghiOXm7LPCSNnWeZ6kL2Uy0k/n/s8zuSBnBS5HPcPD4+1nB9YC4CvyanxkHn1RTlNHpZt/xOPKT3c1p1wJo/I/awXWu+Z93mt3o6Xh5XXevpKEUR6z957BwC/c3tRp56XXB5T0MvbAPzO6zZ+pi3Fo9XLbK0N0PO/pXh4eplaXAQ8PA5zGC7g6WVqPgb0ePCeQ+S7pbkguQDeOB3tocwJHp+Bnv2j957SJzN8FN8gcWi2Z93XEqye1Qj4N0iAtJ/bnXFne13+nacMvRJ83mVPPOPOFvPG96Sll+JIht/1euISGfdw2T43BVn3cNp5sCSy7uGQAx+LRxaO9f3BhhxEv8HvAXUKci98J+L9dngN4L03684p455R6tuL573gc4vv+Ek8PZJI7eLpScr5yohv3vp/gx+/AfXHScg=
+  </data>
+ </layer>
+ <layer id="2" name="WALLS" width="50" height="70">
+  <data encoding="base64" compression="zlib">
+   eJzt2tsKgzAQhOG1SG164fs/bpsLYZFUPEAzM84Pexv2g1LEWCKiiMzwnZl0HsnxDt5eYQdSdmCVHc/Ou1wpO0rnXa5kB1Z2YGUHVnZgZQdWig6V5107+qfimELDkf+r7OifHVgpOpjf+6zfubOm6mC1bN3rMNXandGi6mD9bd3BwZSCoaZgqCkYanZgZQdWdmBlB1Z2YGUHVvk7S2bH1j3n8P91TtdyMO2/lB2M+y+p3A/agZUdWNmBlR1Y5e9L6n3teGLyGb/myNl7zlOfD2/DEWM=
+  </data>
+ </layer>
+ <layer id="4" name="Hazard_deco" width="50" height="70">
+  <data encoding="base64" compression="zlib">
+   eJzt2NENgyAQBmAMvnSHPjT2sUs4SkdxlI7WUQpGIjGYip5wd/5fQmxiSu9ACqcxANvcG/Oerp+6kchylXHrjBl8qx0HAEAu25jBt3blmrofPteOnYrL53u0D0vQB4cYcvpw4/Y4+ntnyZlTizw24zznObTkwfnZzZHKg8N/KgUteVDskxxgPngJeUh/ZyDluYrP8iv3v2UjSovrjVT7930ueRzl87DKaq5AyprZgmp+UnW3LVx3a1k7GtcMlHOb2h5uDfWEoexyJP5AS63saclFQ92/5QwHALxpOSteKQ+3f/Ttop0fWZ6StWFn+OUPs5ew+ZH+LhNkq71e3H4yttpqj8MeT4Ex1+bOCmOjIPGZoYS9CwD2Cnt/28z/yxzOAqXEuVOzUd/LcY7HG/T4Aal9NUI=
+  </data>
+ </layer>
+ <objectgroup id="3" name="Ground" opacity="0.5">
+  <object id="1" x="0" y="0" width="16" height="1120"/>
+  <object id="3" x="0" y="1088" width="800" height="32"/>
+  <object id="5" x="784" y="0" width="16" height="1120"/>
+  <object id="6" x="0" y="0" width="800" height="16"/>
+  <object id="12" x="240" y="1056" width="160" height="32"/>
+  <object id="13" x="480" y="1056" width="32" height="16"/>
+  <object id="15" x="576" y="1072.67" width="208" height="15.3333"/>
+  <object id="22" x="16" y="480.5" width="95.5" height="415.5"/>
+  <object id="24" x="322.667" y="514" width="461.333" height="238"/>
+  <object id="26" x="528" y="944" width="64" height="16"/>
+  <object id="27" x="400" y="896.667" width="95.667" height="23.3333"/>
+  <object id="28" x="160" y="880" width="64" height="16"/>
+  <object id="40" x="400" y="416" width="64" height="16"/>
+  <object id="41" x="544" y="352.5" width="32" height="62.5"/>
+  <object id="42" x="367.333" y="192" width="336.667" height="96"/>
+  <object id="44" x="688" y="368" width="96" height="16"/>
+  <object id="51" x="16" y="112" width="206" height="17"/>
+  <object id="53" x="16" y="192" width="160" height="96"/>
+  <object id="58" x="656" y="144" width="48" height="16"/>
+  <object id="59" x="512" y="112" width="48.3333" height="15.3333"/>
+  <object id="76" x="208" y="112" width="16" height="43"/>
+  <object id="79" x="288" y="480" width="112" height="96"/>
+  <object id="80" x="304" y="576" width="16" height="32"/>
+  <object id="81" x="400" y="496" width="16" height="16"/>
+  <object id="82" x="304" y="640" width="16" height="112"/>
+  <object id="83" x="288" y="656" width="16" height="96"/>
+  <object id="85" x="576" y="752" width="208" height="16"/>
+  <object id="86" x="624" y="768" width="160" height="16"/>
+  <object id="87" x="704" y="784" width="80" height="64"/>
+  <object id="88" x="672" y="784" width="32" height="32"/>
+  <object id="89" x="656" y="784" width="16" height="16"/>
+  <object id="90" x="720" y="848" width="64" height="16"/>
+  <object id="91" x="736" y="864" width="48" height="16"/>
+  <object id="92" x="688" y="384" width="96" height="16"/>
+  <object id="93" x="736" y="400" width="48" height="16"/>
+  <object id="94" x="752" y="416" width="32" height="96"/>
+  <object id="95" x="704" y="432" width="48" height="80"/>
+  <object id="96" x="576" y="448" width="128" height="64"/>
+  <object id="97" x="560" y="464" width="16" height="48"/>
+  <object id="98" x="544" y="496" width="16" height="16"/>
+  <object id="99" x="400" y="288" width="224" height="16"/>
+  <object id="100" x="352" y="144" width="16" height="80"/>
+  <object id="101" x="16" y="128" width="64" height="64"/>
+  <object id="102" x="80" y="128" width="128" height="16"/>
+  <object id="103" x="80" y="160" width="16" height="32"/>
+  <object id="104" x="96" y="176" width="48" height="16"/>
+  <object id="105" x="176" y="144" width="48" height="16"/>
+  <object id="106" x="192" y="160" width="32" height="16"/>
+  <object id="107" x="16" y="288" width="80" height="32"/>
+  <object id="108" x="96" y="288" width="64" height="16"/>
+  <object id="109" x="160" y="848" width="32" height="32"/>
+  <object id="110" x="192" y="864" width="32" height="16"/>
+  <object id="111" x="16" y="896" width="48" height="48"/>
+  <object id="112" x="64" y="896" width="32" height="32"/>
+  <object id="113" x="96" y="896" width="64" height="16"/>
+  <object id="114" x="256" y="1040" width="48" height="16"/>
+  <object id="116" x="576" y="1056" width="144" height="16"/>
+  <object id="117" x="768" y="1056" width="16" height="16"/>
+  <object id="118" x="368" y="464" width="48" height="32"/>
+  <object id="119" x="384" y="432" width="48" height="32"/>
+  <object id="120" x="400" y="416" width="64" height="32"/>
+  <object id="130" x="112" y="512" width="32" height="384"/>
+  <object id="131" x="144" y="544" width="16" height="352"/>
+  <object id="132" x="592" y="944" width="16" height="16"/>
+  <object id="133" x="544" y="960" width="48" height="16"/>
+  <object id="134" x="576" y="976" width="16" height="16"/>
+  <object id="135" x="416" y="912" width="64" height="16"/>
+  <object id="138" x="432" y="928" width="16" height="16"/>
+  <object id="139" x="368" y="96" width="96" height="96"/>
+ </objectgroup>
+ <objectgroup id="4" name="Hazards">
+  <object id="17" x="400" y="1072" width="160" height="16"/>
+  <object id="18" x="16" y="1072" width="64" height="16"/>
+  <object id="33" x="160" y="720" width="20.6667" height="54.6667"/>
+  <object id="34" x="287.75" y="577.5" width="16" height="76.25"/>
+  <object id="37" x="31" y="320" width="16" height="160"/>
+  <object id="46" x="758" y="256" width="16" height="64"/>
+  <object id="48" x="704" y="192" width="16" height="32"/>
+  <object id="50" x="64" y="384" width="48" height="48">
+   <ellipse/>
+  </object>
+  <object id="54" x="176" y="208" width="16" height="64"/>
+  <object id="55" x="352" y="224.5" width="16" height="47.5"/>
+  <object id="57" x="464" y="176" width="256" height="16"/>
+  <object id="60" x="592" y="128" width="32" height="32">
+   <ellipse/>
+  </object>
+  <object id="63" x="624" y="16" width="48" height="48">
+   <ellipse/>
+  </object>
+  <object id="64" x="608" y="1040" width="97" height="17"/>
+  <object id="66" x="304" y="752" width="83" height="19"/>
+  <object id="69" x="271.333" y="48.6667" width="46" height="46">
+   <ellipse/>
+  </object>
+  <object id="70" x="400" y="80" width="32" height="16"/>
+  <object id="72" x="560" y="800" width="48" height="48">
+   <ellipse/>
+  </object>
+  <object id="73" x="256.515" y="944.545" width="45.3333" height="47.3333">
+   <ellipse/>
+  </object>
+  <object id="122" x="416" y="496" width="128" height="16"/>
+  <object id="124" x="576" y="432" width="128" height="16"/>
+  <object id="125" x="704" y="416" width="48" height="16"/>
+  <object id="126" x="32" y="464" width="80" height="16"/>
+  <object id="127" x="112" y="480" width="16" height="32"/>
+  <object id="128" x="128" y="496" width="32" height="16"/>
+  <object id="129" x="144" y="512" width="16" height="32"/>
+ </objectgroup>
+ <objectgroup id="5" name="Goal">
+  <object id="16" x="736" y="1024" width="16" height="16"/>
+  <object id="52" x="80" y="64" width="16" height="16"/>
+  <object id="141" x="78.6667" y="1030" width="16" height="10"/>
+ </objectgroup>
+ <objectgroup id="5" name="Spawns">
+  <object id="142" name="PlayerSpawn" x="117" y="1032.33" width="17.3333" height="17.3333"/>
+ </objectgroup>
+</map>

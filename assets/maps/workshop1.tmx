@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.1" orientation="orthogonal" renderorder="right-down" width="40" height="100" tilewidth="16" tileheight="16" infinite="0" nextlayerid="4" nextobjectid="17">
+ <objectgroup id="3" name="Ground">
+  <object id="1" x="0" y="0" width="16" height="1600"/>
+  <object id="2" x="624" y="0" width="16" height="1600"/>
+  <object id="3" x="0" y="1568" width="640" height="32"/>
+  <object id="13" x="150" y="200" width="64" height="16"/>
+  <object id="14" x="0" y="0" width="640" height="16"/>
+  <object id="15" x="300" y="100" width="340" height="16"/>
+ </objectgroup>
+ <objectgroup id="4" name="Hazards">
+  <object id="16" x="200" y="1584" width="200" height="16"/>
+ </objectgroup>
+ <objectgroup id="1" name="Goal">
+  <object id="3" x="571" y="67.5" width="32" height="32"/>
+ </objectgroup>
+ <objectgroup id="2" name="Spawns">
+  <object id="15" name="PlayerSpawn" x="37.6667" y="1512.33" width="12.3333" height="9.66667"/>
+ </objectgroup>
+ <objectgroup id="3" name="Sensors">
+  <object id="16" name="Item_Leo" x="512" y="1536.33" width="15.6667" height="31.3333"/>
+ </objectgroup>
+</map>

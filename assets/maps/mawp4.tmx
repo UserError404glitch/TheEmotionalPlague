@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.1" orientation="orthogonal" renderorder="right-down" width="40" height="100" tilewidth="16" tileheight="16" infinite="0" nextlayerid="3" nextobjectid="39">
+ <objectgroup id="3" name="Ground">
+  <object id="1" x="0" y="0" width="16" height="1600"/>
+  <object id="2" x="624" y="0" width="16" height="1600"/>
+  <object id="3" x="0" y="1568" width="640" height="32"/>
+  <object id="14" x="0" y="0" width="640" height="16"/>
+  <object id="15" x="132.667" y="448" height="0.666667"/>
+  <object id="16" x="202.667" y="373.33"/>
+  <object id="17" x="494.955" y="445.39" width="36.9091" height="16"/>
+  <object id="18" x="396.5" y="380.5" width="76.6667" height="12.6667"/>
+  <object id="19" x="29.75" y="268.29" width="112.667" height="16"/>
+  <object id="20" x="93.75" y="284.29" width="16" height="32"/>
+  <object id="21" x="205.75" y="268.29" width="64" height="16"/>
+  <object id="22" x="269.75" y="172.29" width="16" height="176"/>
+  <object id="23" x="397.75" y="268.29" width="16" height="48"/>
+  <object id="24" x="413.75" y="268.29" width="48" height="16"/>
+  <object id="25" x="525.75" y="252.29" width="96" height="16"/>
+  <object id="33" x="15.9891" y="1504.02" width="32.0109" height="15.7267"/>
+  <object id="34" x="16.1818" y="1455.99" width="31.8174" height="8.17791"/>
+  <object id="35" x="591.953" y="1504.01" width="32.0109" height="15.7267"/>
+  <object id="36" x="495.495" y="1504.39" width="32.0109" height="15.7267"/>
+  <object id="37" x="448.245" y="1440.05" width="32.0109" height="15.7267"/>
+  <object id="38" x="303.995" y="1440.12" width="32.0578" height="15.9934"/>
+ </objectgroup>
+ <objectgroup id="2" name="Spawns">
+  <object id="32" name="PlayerSpawn" x="308" y="1510" width="17" height="19"/>
+ </objectgroup>
+ <objectgroup id="4" name="Hazards">
+  <object id="16" x="200" y="1584" width="200" height="16"/>
+  <object id="26" x="269.667" y="164.46" width="15.9583" height="7.60417"/>
+  <object id="27" x="397.833" y="259.96" width="32.5" height="8.25"/>
+  <object id="28" x="158" y="124.5" width="63.75" height="14.5"/>
+  <object id="29" x="206.333" y="260.67" width="63.6667" height="6.66667"/>
+  <object id="30" x="61.1667" y="258.33" width="48.1667" height="9.33333"/>
+  <object id="31" x="383.5" y="89.5" width="96.5" height="51.5"/>
+ </objectgroup>
+ <objectgroup id="1" name="Goal"/>
+</map>
